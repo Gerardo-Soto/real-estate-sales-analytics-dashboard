@@ -67,3 +67,17 @@ FAM | META SEQ | SST SEQ         | RANGE
     |          | 00000016 00000025 META DELETED
     |          | 00000017 00000026 META DELETED
     |          | 00000018 00000024 META DELETED
+Time 2026-12-17T20:54:38.524627245Z
+Commit 00000044 14294 keys in 10ms 243µs 146ns
+FAM | META SEQ | SST SEQ         | RANGE
+  0 | 00000041 | 00000040 SST    |                                                                             O                        | c44bdff4074eecdb-c44bdff4074eecdb (0 MiB, fresh, 38 bytes, 1 entries, 0 tombstones)
+  3 | 00000042 | 00000038 SST    |   [===============================================================================================]  | 05e17dace66fa39e-fc4a20f15fb74379 (0 MiB, fresh, 141 bytes, 9 entries, 0 tombstones)
+  1 | 00000043 | 00000037 SST    | [==================================================================================================] | 000484ce92df92ac-fffec925b18eeb5e (1 MiB, fresh, 1519645 bytes, 14199 entries, 0 tombstones)
+  2 | 00000044 | 00000039 SST    | [=================================================================================================]  | 0005ffee8faa14c0-fc96dd8153affb1a (2 MiB, fresh, 3035181 bytes, 85 entries, 0 tombstones)
+Time 2026-12-17T20:56:33.998531372Z
+Commit 00000052 502 keys in 10ms 568µs 82ns
+FAM | META SEQ | SST SEQ         | RANGE
+  0 | 00000049 | 00000048 SST    |                                                                             O                        | c44bdff4074eecdb-c44bdff4074eecdb (0 MiB, fresh, 38 bytes, 1 entries, 0 tombstones)
+  3 | 00000050 | 00000045 SST    |                  [================================================================]                  | 2df54d3cc86206e6-d1f9162a550682d7 (0 MiB, fresh, 69 bytes, 3 entries, 0 tombstones)
+  2 | 00000051 | 00000046 SST    | [===============================================================================================]    | 0005ffee8faa14c0-f82d0af2d8df3ced (0 MiB, fresh, 60148 bytes, 30 entries, 0 tombstones)
+  1 | 00000052 | 00000047 SST    | [==================================================================================================] | 0005ffee8faa14c0-fe009129f67cd66b (0 MiB, fresh, 267890 bytes, 468 entries, 0 tombstones)
