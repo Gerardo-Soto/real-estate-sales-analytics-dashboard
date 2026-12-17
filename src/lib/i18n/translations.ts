@@ -153,7 +153,7 @@ export const translations: Record<
       propertyType:
         "Tipo de Propiedad",
       allPropertyTypes:
-        "Todos los tipos de propiedad",
+        "Todos los tipos",
     },
 
     kpis: {
@@ -355,7 +355,7 @@ export const translations: Record<
       title: "Commercial Performance",
       subtitle:
         "Revenue, commercial efficiency and sales performance analysis.",
-      storytelling: "Storytelling",
+      storytelling: "Storytelling (ES)",
       annualComparison:
         "Annual Comparison",
       yoy: "YoY Change",

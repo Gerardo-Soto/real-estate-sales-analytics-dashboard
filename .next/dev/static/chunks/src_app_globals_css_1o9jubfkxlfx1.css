@@ -1306,8 +1306,8 @@
 .storytelling-button:before {
   content: "";
   aspect-ratio: 1;
-  background: conic-gradient(from 0deg, #111827, #374151, #9ca3af, #60a5fa, #6366f1, #225bd4, #0a1224,);
   z-index: 0;
+  background: conic-gradient(#111827, #374151, #9ca3af, #60a5fa, #6366f1, #225bd4, #0a1224);
   width: 180%;
   animation: 3s linear infinite storytelling-border-spin;
   position: absolute;

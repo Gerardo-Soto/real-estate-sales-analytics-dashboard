@@ -1600,7 +1600,7 @@ const translations = {
             showingResults: "Mostrando resultados para",
             activeFilters: "Filtros activos",
             propertyType: "Tipo de Propiedad",
-            allPropertyTypes: "Todos los tipos de propiedad"
+            allPropertyTypes: "Todos los tipos"
         },
         kpis: {
             totalRevenue: "Ingreso Total",
@@ -1693,7 +1693,7 @@ const translations = {
             brand: "Real Estate Sales Analytics",
             title: "Commercial Performance",
             subtitle: "Revenue, commercial efficiency and sales performance analysis.",
-            storytelling: "Storytelling",
+            storytelling: "Storytelling (ES)",
             annualComparison: "Annual Comparison",
             yoy: "YoY Change",
             cohortExplanation: "M0 = first purchase · 0% = observed period without repurchase · — = period not yet observable"
